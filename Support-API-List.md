@@ -13,6 +13,6 @@
 **Account**
 * Get Wallet Balance
 
-C2C Lending
+**C2C Lending**
 * Get Lending Coin Info
 

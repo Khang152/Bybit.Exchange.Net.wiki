@@ -1,4 +1,4 @@
-## v2024.1.24 (24 Jan 2024)
+### v2024.1.24 (24 Jan 2024)
 #### New Features
 - Gateway support
 #### Enhancements
@@ -6,10 +6,10 @@
 #### Bug Fixes
 - Fix Error Response Return
 
-## v2024.1.23 (23 Jan 2024)
+### v2024.1.23 (23 Jan 2024)
 #### Enhancements
 - Add Get Wallet Balance API
 
-## v2024.1.22 (22 Jan 2024)
+### v2024.1.22 (22 Jan 2024)
 #### Enhancements
 - Inits Project

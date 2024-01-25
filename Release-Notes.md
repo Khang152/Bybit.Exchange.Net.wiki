@@ -1,3 +1,8 @@
+### v2024.1.25
+#### Enhancements
+- Add Amend Order API
+- Add Cancel All Orders API
+
 ### v2024.1.24
 #### New Features
 - Gateway support

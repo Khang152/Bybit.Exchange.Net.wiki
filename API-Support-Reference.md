@@ -22,6 +22,10 @@
   - Endpoint: `/v5/order/create`
   - Description: This endpoint supports to create the order for spot, spot margin, USDT perpetual, USDC perpetual, USDC futures, inverse futures and options.
 
+#### **Amend Order**
+  - Endpoint: `/v5/order/amend`
+  - Description: Amend an existing order on the Bybit API. 
+
 #### **Cancel Order**
   - Endpoint: `/v5/order/cancel`
   - Description: Cancel a previously placed order.
@@ -29,6 +33,10 @@
 #### **Get Open Orders (real-time)**
   - Endpoint: `/v5/order/realtime`
   - Description: Query unfilled or partially filled orders in real-time. To query older order records, please use the [order history](https://bybit-exchange.github.io/docs/v5/order/order-list) interface.
+
+#### **Cancel All Orders**
+  - Endpoint: `/v5/order/cancel-all`
+  - Description: Cancel all open orders.
 
 #### **Get Order History (2 years)**
   - Endpoint: `/v5/order/history`

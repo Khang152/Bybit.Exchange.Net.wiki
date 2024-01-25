@@ -1,46 +1,46 @@
 ## Market
 
-- **Get Bybit Server Time:**
+#### **Get Bybit Server Time**
   - Endpoint: `/v5/market/time`
   - Description: Retrieve the current server time from the Bybit API.
 
-- **Get Kline:**
+#### **Get Kline:**
   - Endpoint: `/v5/market/kline`
   - Description: Query for historical klines (also known as candles/candlesticks). Charts are returned in groups based on the requested interval..
 
-- **Get Instruments Info:**
+#### **Get Instruments Info:**
   - Endpoint: `/v5/market/instruments-info`
   - Description: Query for the instrument specification of online trading pairs.
 
-- **Get Tickers:**
+#### **Get Tickers:**
   - Endpoint: `/v5/market/tickers`
   - Description: Query for the latest price snapshot, best bid/ask price, and trading volume in the last 24 hours.
 
 ## Trade
 
-- **Place Order:**
+#### **Place Order:**
   - Endpoint: `/v5/order/create`
   - Description: This endpoint supports to create the order for spot, spot margin, USDT perpetual, USDC perpetual, USDC futures, inverse futures and options.
 
-- **Cancel Order:**
+#### **Cancel Order:**
   - Endpoint: `/v5/order/cancel`
   - Description: Cancel a previously placed order.
 
-- **Get Open Orders (real-time):**
+#### **Get Open Orders (real-time):**
   - Endpoint: `/v5/order/realtime`
   - Description: Query unfilled or partially filled orders in real-time. To query older order records, please use the [order history](https://bybit-exchange.github.io/docs/v5/order/order-list) interface.
 
-- **Get Order History (2 years):**
+#### **Get Order History (2 years):**
   - Endpoint: `/v5/order/history`
   - Description: Query order history. As order creation/cancellation is asynchronous, the data returned from this endpoint may delay. If you want to get real-time order information, you could query this [endpoint](https://bybit-exchange.github.io/docs/v5/order/open-order) or rely on the [websocket stream](https://bybit-exchange.github.io/docs/v5/websocket/private/order) (recommended).
 
 ## Account
 
-- **Get Wallet Balance:**
+#### **Get Wallet Balance:**
   - Endpoint: `/v5/account/wallet-balance`
   - Description: Obtain wallet balance, query asset information of each currency, and account risk rate information. By default, currency information with assets or liabilities of 0 is not returned.
 
-## C2C Lending
+#### C2C Lending
 
 - **Get Lending Coin Info:**
   - Endpoint: `/v5/lending/info`

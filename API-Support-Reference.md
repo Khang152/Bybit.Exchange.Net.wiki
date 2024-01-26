@@ -6,7 +6,7 @@
 
 #### **Get Kline**
   - Endpoint: `/v5/market/kline`
-  - Description: Query for historical klines (also known as candles/candlesticks). Charts are returned in groups based on the requested interval..
+  - Description: Query for historical klines (also known as candles/candlesticks). Charts are returned in groups based on the requested interval.
 
 #### **Get Instruments Info**
   - Endpoint: `/v5/market/instruments-info`
@@ -15,6 +15,10 @@
 #### **Get Tickers**
   - Endpoint: `/v5/market/tickers`
   - Description: Query for the latest price snapshot, best bid/ask price, and trading volume in the last 24 hours.
+
+#### **Get Open Interest**
+  - Endpoint: `/v5/market/open-interest`
+  - Description: Get the open interest of each symbol.
 
 ## Trade
 
@@ -41,6 +45,10 @@
 #### **Get Order History (2 years)**
   - Endpoint: `/v5/order/history`
   - Description: Query order history. As order creation/cancellation is asynchronous, the data returned from this endpoint may delay. If you want to get real-time order information, you could query this [endpoint](https://bybit-exchange.github.io/docs/v5/order/open-order) or rely on the [websocket stream](https://bybit-exchange.github.io/docs/v5/websocket/private/order) (recommended).
+
+#### **Get Trade History (2 years)**
+  - Endpoint: `/v5/execution/list`
+  - Description: Query users' execution records, sorted by execTime in descending order. However, for Classic spot, they are sorted by execId in descending order.
 
 ## Account
 

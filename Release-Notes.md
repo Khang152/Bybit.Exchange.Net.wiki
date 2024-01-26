@@ -1,3 +1,11 @@
+### v2024.1.26
+- **Enhancements**
+  - Add Get Open Interest API
+  - Add Get Trade History API
+- **Bug Fixes**
+  - Fix Get Order History Api Request
+  - Fix Retry Times
+
 ### v2024.1.25
 - **Enhancements**
   - Add Amend Order API

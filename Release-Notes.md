@@ -1,3 +1,10 @@
+### v2024.1.29
+- **Enhancements**
+  - Add Get Orderbook API
+  - Add Get Account Info API
+  - Add Get Long Short Ratio API
+  - Add Get Fee Rate API
+
 ### v2024.1.26
 - **Enhancements**
   - Add Get Open Interest API

@@ -72,9 +72,9 @@
   - Endpoint: `/v5/account/info`
   - Description: Query the margin mode configuration of the account.
 
-#### C2C Lending
+## C2C Lending
 
-- **Get Lending Coin Info**
+#### **Get Lending Coin Info**
   - Endpoint: `/v5/lending/info`
   - Description: Get the basic information of lending coins
 

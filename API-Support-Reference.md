@@ -12,6 +12,10 @@
   - Endpoint: `/v5/market/instruments-info`
   - Description: Query for the instrument specification of online trading pairs.
 
+#### **Get Orderbook**
+  - Endpoint: `/v5/market/orderbook`
+  - Description: Query for orderbook depth data.
+
 #### **Get Tickers**
   - Endpoint: `/v5/market/tickers`
   - Description: Query for the latest price snapshot, best bid/ask price, and trading volume in the last 24 hours.
@@ -19,6 +23,10 @@
 #### **Get Open Interest**
   - Endpoint: `/v5/market/open-interest`
   - Description: Get the open interest of each symbol.
+
+#### **Get Long Short Ratio**
+  - Endpoint: `/v5/market/account-ratio`
+  - Description: Get a long short Ratio.
 
 ## Trade
 
@@ -55,6 +63,14 @@
 #### **Get Wallet Balance**
   - Endpoint: `/v5/account/wallet-balance`
   - Description: Obtain wallet balance, query asset information of each currency, and account risk rate information. By default, currency information with assets or liabilities of 0 is not returned.
+
+#### **Get Fee Rate**
+  - Endpoint: `/v5/account/fee-rate`
+  - Description: Get the trading fee rate.
+
+#### **Get Account Info**
+  - Endpoint: `/v5/account/info`
+  - Description: Query the margin mode configuration of the account.
 
 #### C2C Lending
 

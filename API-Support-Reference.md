@@ -76,7 +76,27 @@
 
 #### **Get Lending Coin Info**
   - Endpoint: `/v5/lending/info`
-  - Description: Get the basic information of lending coins
+  - Description: Get the basic information of lending coins.
+
+#### **Deposit Funds**
+  - Endpoint: `/v5/lending/purchase`
+  - Description: Lending funds to Bybit asset pool.
+
+#### **Redeem Funds**
+  - Endpoint: `/v5/lending/redeem`
+  - Description: Withdraw funds from the Bybit asset pool.
+
+#### **Cancel Redeem**
+  - Endpoint: `/v5/lending/redeem-cancel`
+  - Description: Cancel the withdrawal operation.
+
+#### **Get Order Records**
+  - Endpoint: `/v5/lending/history-order`
+  - Description: Get lending or redeem history.
+
+#### **Get Lending Account Info**
+  - Endpoint: `/v5/lending/account`
+  - Description: Get lending account Info.
 
 ---
 **Note:** Ensure that you have the necessary authentication and follow Bybit's API documentation for accurate implementation.

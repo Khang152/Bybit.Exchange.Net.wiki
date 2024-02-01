@@ -1,3 +1,11 @@
+### v2024.2.1
+- **Enhancements**
+  - Add Deposit Funds API
+  - Add Redeem Funds API
+  - Add Cancel Redeem API
+  - Add Get Order Records API
+  - Add Get Lending Account Info API
+
 ### v2024.1.29
 - **Enhancements**
   - Add Get Orderbook API

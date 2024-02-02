@@ -1,3 +1,7 @@
+### v2024.2.2
+- **Enhancements**
+  - Update Bybit Response Model: The 'Information' Property now includes raw data from the request and response.
+
 ### v2024.2.1
 - **Enhancements**
   - Add Deposit Funds API

@@ -1,3 +1,13 @@
+### v2024.2.4
+- **Enhancements**
+  - Add Add Set DCP API
+  - Add Get Borrow Quota API
+  - Add Batch Cancel Order API
+  - Add Batch Amend Order API
+  - Add Batch Place Order API
+  - Update Place Order Request Model
+  - Update README.md
+
 ### v2024.2.2
 - **Enhancements**
   - Update Bybit Response Model: The 'Information' Property now includes raw data from the request and response.

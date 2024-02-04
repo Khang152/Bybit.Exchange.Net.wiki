@@ -58,6 +58,26 @@
   - Endpoint: `/v5/execution/list`
   - Description: Query users' execution records, sorted by execTime in descending order. However, for Classic spot, they are sorted by execId in descending order.
 
+#### **Batch Place Order**
+  - Endpoint: `/v5/order/create-batch`
+  - Description: This endpoint allows you to place more than one order in a single request.
+
+#### **Batch Amend Order**
+  - Endpoint: `/v5/order/create-batch`
+  - Description: This endpoint allows you to amend more than one open order in a single request.
+
+#### **Batch Cancel Order**
+  - Endpoint: `/v5/order/cancel-batch`
+  - Description: This endpoint allows you to cancel more than one open order in a single request.
+
+#### **Get Borrow Quota (Spot)**
+  - Endpoint: `/v5/order/spot-borrow-check`
+  - Description: Query the available balance for Spot trading and Margin trading.
+
+#### **Set DCP (Options)**
+  - Endpoint: `/v5/order/disconnected-cancel-all`
+  - Description: You can use [this endpoint](https://bybit-exchange.github.io/docs/v5/account/account-info) to get your current DCP configuration.
+
 ## Account
 
 #### **Get Wallet Balance**

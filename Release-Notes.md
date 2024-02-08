@@ -1,3 +1,8 @@
+### v2024.2.8
+- **Enhancements**
+  - Add Get Exchange Broker Earning API
+  - Add Get Exchange Broker Account Info API
+
 ### v2024.2.4
 - **Enhancements**
   - Add Add Set DCP API

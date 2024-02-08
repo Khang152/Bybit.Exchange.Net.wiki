@@ -118,5 +118,15 @@
   - Endpoint: `/v5/lending/account`
   - Description: Get lending account Info.
 
+## Broker
+
+#### **Get Exchange Broker Earning**
+  - Endpoint: `/v5/broker/earnings-info`
+  - Description: Get exchange broker earning info.
+
+#### **Get Exchange Broker Account Info**
+  - Endpoint: `/v5/broker/account-info`
+  - Description: Get exchange broker account info.
+
 ---
 **Note:** Ensure that you have the necessary authentication and follow Bybit's API documentation for accurate implementation.

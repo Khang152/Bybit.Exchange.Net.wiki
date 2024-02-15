@@ -1,3 +1,11 @@
+### v2024.2.15
+- **Enhancements**
+  - Add Get Leverage Token Info API
+  - Add Get Leveraged Token Market API
+  - Add Purchase API
+  - Add Redeem API
+  - Add Get Purchase/Redemption Records API
+
 ### v2024.2.8
 - **Enhancements**
   - Add Get Exchange Broker Earning API

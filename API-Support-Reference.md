@@ -92,6 +92,28 @@
   - Endpoint: `/v5/account/info`
   - Description: Query the margin mode configuration of the account.
 
+## Spot Leverage Token
+
+#### **Get Leverage Token Info**
+  - Endpoint: `/v5/spot-lever-token/info`
+  - Description: Query leverage token information.
+
+#### **Get Leveraged Token Market**
+  - Endpoint: `/v5/spot-lever-token/reference`
+  - Description: Get leverage token market information.
+
+#### **Purchase**
+  - Endpoint: `/v5/spot-lever-token/purchase`
+  - Description: Purchase levearge token.
+
+#### **Redeem**
+  - Endpoint: `/v5/spot-lever-token/redeem`
+  - Description: Redeem leverage token.
+
+#### **Get Purchase/Redemption Records**
+  - Endpoint: `/v5/spot-lever-token/order-record`
+  - Description: Get purchase or redeem history.
+
 ## C2C Lending
 
 #### **Get Lending Coin Info**

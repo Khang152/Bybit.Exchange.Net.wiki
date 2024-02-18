@@ -1,3 +1,10 @@
+### v2024.2.18
+- **Enhancements**
+  - Add V5 Class
+  - Update Quick Setup Code in README
+- **Bug Fixes**
+  - Fix Duplicate Reference in BybitRestClient
+
 ### v2024.2.15
 - **Enhancements**
   - Add Get Leverage Token Info API

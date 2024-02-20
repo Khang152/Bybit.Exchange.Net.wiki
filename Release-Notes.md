@@ -1,3 +1,7 @@
+### v2024.2.20
+- **Enhancements**
+  - Add List Items for Get Kline API
+
 ### v2024.2.18
 - **Enhancements**
   - Add V5 Class

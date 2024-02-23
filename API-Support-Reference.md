@@ -114,6 +114,24 @@
   - Endpoint: `/v5/spot-lever-token/order-record`
   - Description: Get purchase or redeem history.
 
+## Spot Margin Trade (UTA)
+
+#### **Get VIP Margin Data**
+  - Endpoint: `/v5/spot-margin-trade/data`
+  - Description: This margin data is for Unified account in particular.
+
+#### **Toggle Margin Trade**
+  - Endpoint: `/v5/spot-margin-trade/switch-mode`
+  - Description: Turn on / off spot margin trade.
+
+#### **Set Leverage**
+  - Endpoint: `/v5/spot-margin-trade/set-leverage`
+  - Description: Set the user's maximum leverage in spot cross margin.
+
+#### **Get Status And Leverage**
+  - Endpoint: `/v5/spot-margin-trade/state`
+  - Description: Get Status And Leverage.
+
 ## C2C Lending
 
 #### **Get Lending Coin Info**

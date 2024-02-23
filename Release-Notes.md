@@ -1,6 +1,13 @@
+### v2024.2.23
+- **Enhancements**
+  - [Spot Margin Trade (UTA)] Add Get VIP Margin Data API
+  - [Spot Margin Trade (UTA)] Add Toggle Margin Trade API
+  - [Spot Margin Trade (UTA)] Add Set Leverage API
+  - [Spot Margin Trade (UTA)] Add Get Status And Leverage API
+
 ### v2024.2.20
 - **Enhancements**
-  - Add List Items for Get Kline API
+  - [Market] Add List Items for Get Kline API
 
 ### v2024.2.18
 - **Enhancements**
@@ -11,24 +18,24 @@
 
 ### v2024.2.15
 - **Enhancements**
-  - Add Get Leverage Token Info API
-  - Add Get Leveraged Token Market API
-  - Add Purchase API
-  - Add Redeem API
-  - Add Get Purchase/Redemption Records API
+  - [Spot Leverage Token] Add Get Leverage Token Info API
+  - [Spot Leverage Token] Add Get Leveraged Token Market API
+  - [Spot Leverage Token] Add Purchase API
+  - [Spot Leverage Token] Add Redeem API
+  - [Spot Leverage Token] Add Get Purchase/Redemption Records API
 
 ### v2024.2.8
 - **Enhancements**
-  - Add Get Exchange Broker Earning API
-  - Add Get Exchange Broker Account Info API
+  - [Broker] Add Get Exchange Broker Earning API
+  - [Broker] Add Get Exchange Broker Account Info API
 
 ### v2024.2.4
 - **Enhancements**
-  - Add Add Set DCP API
-  - Add Get Borrow Quota API
-  - Add Batch Cancel Order API
-  - Add Batch Amend Order API
-  - Add Batch Place Order API
+  - [Trade] Add Set DCP API
+  - [Trade] Add Get Borrow Quota API
+  - [Trade] Add Batch Cancel Order API
+  - [Trade] Add Batch Amend Order API
+  - [Trade] Add Batch Place Order API
   - Update Place Order Request Model
   - Update README.md
 
@@ -38,43 +45,44 @@
 
 ### v2024.2.1
 - **Enhancements**
-  - Add Deposit Funds API
-  - Add Redeem Funds API
-  - Add Cancel Redeem API
-  - Add Get Order Records API
-  - Add Get Lending Account Info API
+  - [C2C Lending] Add Deposit Funds API
+  - [C2C Lending] Add Redeem Funds API
+  - [C2C Lending] Add Cancel Redeem API
+  - [C2C Lending] Add Get Order Records API
+  - [C2C Lending] Add Get Lending Account Info API
 
 ### v2024.1.29
 - **Enhancements**
-  - Add Get Orderbook API
-  - Add Get Account Info API
-  - Add Get Long Short Ratio API
-  - Add Get Fee Rate API
+  - [Market] Add Get Orderbook API
+  - [Market] Add Get Long Short Ratio API
+  - [Account] Get Get Account Info
+  - [Account] Add Get Fee Rate API
 
 ### v2024.1.26
 - **Enhancements**
-  - Add Get Open Interest API
-  - Add Get Trade History API
+  - [Trade] Add Get Open Interest API
+  - [Trade] Add Get Trade History API
 - **Bug Fixes**
   - Fix Get Order History Api Request
   - Fix Retry Times
 
 ### v2024.1.25
 - **Enhancements**
-  - Add Amend Order API
-  - Add Cancel All Orders API
+  - [Trade] Add Amend Order API
+  - [Trade] Add Cancel All Orders API
+  - [Trade] Update PlaceOrder Model
 
 ### v2024.1.24
 - **New Features**
   - Gateway support
 - **Enhancements**
-  - Add Get Lending Coin Info API
+  - [C2CLending] Add Get Lending Coin Info API
 - **Bug Fixes**
   - Fix Error Response Return
 
 ### v2024.1.23
 - **Enhancements**
-  - Add Get Wallet Balance API
+  - [Account] Add Get Wallet Balance API
 
 ### v2024.1.22
 - **Enhancements**

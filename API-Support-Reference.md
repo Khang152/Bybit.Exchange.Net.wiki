@@ -132,6 +132,12 @@
   - Endpoint: `/v5/spot-margin-trade/state`
   - Description: Get Status And Leverage.
 
+## Institutional Loan
+
+#### **Get Product Info**
+  - Endpoint: `/v5/ins-loan/product-infos`
+  - Description: This endpoint can be queried without api key and secret, then it returns public product data. If your uid is bound with OTC loan product, then you can get your private product data by calling the endpoint with api key and secret. If your uid is not bound with OTC loan product but api key and secret are also passed, it will return public data only
+
 ## C2C Lending
 
 #### **Get Lending Coin Info**

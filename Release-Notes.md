@@ -1,3 +1,7 @@
+### v2024.3.3
+- **Enhancements**
+  - [Institutional Loan] Add Get Product Info API
+
 ### v2024.2.23
 - **Enhancements**
   - [Spot Margin Trade (UTA)] Add Get VIP Margin Data API

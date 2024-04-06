@@ -1,3 +1,8 @@
+### v2024.4.6
+- **Enhancements**
+  - [Institutional Loan] Add Get Loan Orders API
+  - [Institutional Loan] Add Get Margin Coin Info API
+
 ### v2024.3.3
 - **Enhancements**
   - [Institutional Loan] Add Get Product Info API

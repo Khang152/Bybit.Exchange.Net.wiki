@@ -138,6 +138,14 @@
   - Endpoint: `/v5/ins-loan/product-infos`
   - Description: This endpoint can be queried without api key and secret, then it returns public product data. If your uid is bound with OTC loan product, then you can get your private product data by calling the endpoint with api key and secret. If your uid is not bound with OTC loan product but api key and secret are also passed, it will return public data only
 
+#### **Get Margin Coin Info**
+  - Endpoint: `v5/ins-loan/ensure-tokens-convert`
+  - Description: This endpoint can be queried without api key and secret, then it returns public margin data. If your uid is bound with OTC loan product, then you can get your private margin data by calling the endpoint with api key and secret. If your uid is not bound with OTC loan product but api key and secret are also passed, it will return public data only.
+
+#### **Get Loan Orders**
+  - Endpoint: `/v5/ins-loan/loan-order`
+  - Description: Get the past 2 years data by default. Get up to the past 2 years of data.
+
 ## C2C Lending
 
 #### **Get Lending Coin Info**

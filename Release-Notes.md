@@ -1,3 +1,7 @@
+### v2024.4.11
+- **Bug Fixes**
+  - Fix Get Instruments Info Base Request API
+
 ### v2024.4.6
 - **Enhancements**
   - [Institutional Loan] Add Get Loan Orders API

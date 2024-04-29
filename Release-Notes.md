@@ -1,3 +1,7 @@
+### v2024.4.29
+- **Enhancements**
+  - [Common] Add Demo Domain
+
 ### v2024.4.11
 - **Bug Fixes**
   - Fix Get Instruments Info Base Request API

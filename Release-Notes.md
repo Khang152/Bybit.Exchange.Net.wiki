@@ -1,6 +1,7 @@
 ### v2024.4.29
 - **Enhancements**
   - [Common] Add Demo Domain
+  - [Common] Update Features Page
 
 ### v2024.4.11
 - **Bug Fixes**

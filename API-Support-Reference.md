@@ -78,6 +78,16 @@
   - Endpoint: `/v5/order/disconnected-cancel-all`
   - Description: You can use [this endpoint](https://bybit-exchange.github.io/docs/v5/account/account-info) to get your current DCP configuration.
 
+## Position
+
+#### **Get Position Info**
+  - Endpoint: `/v5/position/list`
+  - Description: Query real-time position data, such as position size, cumulative realizedPNL.
+
+#### **Set Leverage**
+  - Endpoint: `/v5/position/set-leverage`
+  - Description: Set the leverage.
+
 ## Account
 
 #### **Get Wallet Balance**
@@ -91,6 +101,10 @@
 #### **Get Account Info**
   - Endpoint: `/v5/account/info`
   - Description: Query the margin mode configuration of the account.
+
+#### **Request Demo Trading Funds**
+  - Endpoint: `/v5/account/demo-apply-money`
+  - Description: Request Demo Trading Funds.
 
 ## Spot Leverage Token
 

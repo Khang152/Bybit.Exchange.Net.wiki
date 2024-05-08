@@ -1,3 +1,9 @@
+### v2024.5.8
+- **Enhancements**
+  - [Account] Add Demo Apply Money API
+  - [Position] Add Get Position Info API
+  - [Position] Add Set Leverage API
+
 ### v2024.4.29
 - **Enhancements**
   - [Common] Add Demo Domain

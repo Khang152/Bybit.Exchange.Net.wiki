@@ -1,3 +1,7 @@
+### v2024.6.16
+- **Bug Fixes**
+  - Fix Server Timestamp Error
+
 ### v2024.5.8
 - **Enhancements**
   - [Account] Add Demo Apply Money API

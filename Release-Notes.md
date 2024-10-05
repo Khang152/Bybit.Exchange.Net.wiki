@@ -1,3 +1,7 @@
+### v2024.10.5
+- **Enhancements**
+  - [Market] Add Get Funding Rate History API
+
 ### v2024.6.16
 - **Bug Fixes**
   - Fix Server Timestamp Error

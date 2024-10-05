@@ -20,6 +20,10 @@
   - Endpoint: `/v5/market/tickers`
   - Description: Query for the latest price snapshot, best bid/ask price, and trading volume in the last 24 hours.
 
+#### **Get Funding Rate History**
+  - Endpoint: `/v5/market/tickers`
+  - Description: Query for historical funding rates. Each symbol has a different funding interval. For example, if the interval is 8 hours and the current time is UTC 12, then it returns the last funding rate, which settled at UTC 8.
+
 #### **Get Open Interest**
   - Endpoint: `/v5/market/open-interest`
   - Description: Get the open interest of each symbol.

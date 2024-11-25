@@ -1,3 +1,7 @@
+### v2024.11.25
+- **Enhancements**
+  - Support .Net 9
+
 ### v2024.10.5
 - **Enhancements**
   - [Market] Add Get Funding Rate History API

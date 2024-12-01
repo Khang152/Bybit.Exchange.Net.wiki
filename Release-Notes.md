@@ -1,3 +1,7 @@
+### v2024.12.1
+- **Bug Fixes**
+  - [Trade] Fix PlaceOrder API Parameters
+
 ### v2024.11.25
 - **Enhancements**
   - Support .Net 9

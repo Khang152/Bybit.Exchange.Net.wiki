@@ -1,3 +1,8 @@
+### v2024.12.12
+- **Enhancements**
+  - [Position] Add Switch Position Mode API
+  - [Position] Add Set Trading Stop API
+
 ### v2024.12.1
 - **Bug Fixes**
   - [Trade] Fix PlaceOrder API Parameters

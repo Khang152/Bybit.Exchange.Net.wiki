@@ -92,6 +92,14 @@
   - Endpoint: `/v5/position/set-leverage`
   - Description: Set the leverage.
 
+#### **Switch Position Mode**
+  - Endpoint: `/v5/position/switch-mode`
+  - Description: It supports to switch the position mode for USDT perpetual and Inverse futures. If you are in one-way Mode, you can only open one position on Buy or Sell side. If you are in hedge mode, you can open both Buy and Sell side positions simultaneously.
+
+#### **Set Trading Stop**
+  - Endpoint: `/v5/position/trading-stop`
+  - Description: Set the take profit, stop loss or trailing stop for the position.
+
 ## Account
 
 #### **Get Wallet Balance**

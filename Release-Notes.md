@@ -1,3 +1,8 @@
+### v2025.5.8
+- **Enhancements**
+  - [Crypto Loan] Add Get Unpaid Loans API
+  - [Crypto Loan] Add Repay API
+
 ### v2024.12.12
 - **Enhancements**
   - [Position] Add Switch Position Mode API

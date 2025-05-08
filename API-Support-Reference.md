@@ -158,6 +158,16 @@
   - Endpoint: `/v5/spot-margin-trade/state`
   - Description: Get Status And Leverage.
 
+## Crypto Loan
+
+#### **Get Unpaid Loans**
+  - Endpoint: `v5/crypto-loan/ongoing-orders`
+  - Description: Query for your ongoing loans.
+
+#### **Toggle Margin Trade**
+  - Endpoint: `/v5/crypto-loan/repay`
+  - Description: Fully or partially repay a loan. If interest is due, that is paid off first, with the loaned amount being paid off only after due interest.
+
 ## Institutional Loan
 
 #### **Get Product Info**

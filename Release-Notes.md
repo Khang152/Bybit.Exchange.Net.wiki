@@ -1,3 +1,7 @@
+### v2025.6.12
+- **Enhancements**
+  - [Position] Get Closed PnL API
+
 ### v2025.5.8
 - **Enhancements**
   - [Crypto Loan] Add Get Unpaid Loans API

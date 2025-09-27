@@ -104,6 +104,14 @@
   - Endpoint: `/v5/position/trading-stop`
   - Description: Set the take profit, stop loss or trailing stop for the position.
 
+#### **Set Auto Add Margin**
+  - Endpoint: `/v5/position/set-auto-add-margin`
+  - Description: Turn on/off auto-add-margin for isolated margin position.
+
+#### **Add Or Reduce Margin**
+  - Endpoint: `/v5/position/add-margin`
+  - Description: Manually add or reduce margin for isolated margin position.
+
 ## Account
 
 #### **Get Wallet Balance**

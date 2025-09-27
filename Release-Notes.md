@@ -1,3 +1,8 @@
+### v2025.9.27
+- **Enhancements**
+  - [Position] Set Auto Add Margin API
+  - [Position] Add Or Reduce Margin API
+
 ### v2025.6.12
 - **Enhancements**
   - [Position] Get Closed PnL API

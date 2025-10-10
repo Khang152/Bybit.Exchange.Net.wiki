@@ -130,6 +130,22 @@
   - Endpoint: `/v5/account/demo-apply-money`
   - Description: Request Demo Trading Funds.
 
+## Asset
+
+#### **Get Coin Info**
+  - Endpoint: `/v5/asset/coin/query-info`
+  - Description: Query coin information, including chain information, withdraw and deposit status.
+
+#### **Get Sub UID**
+  - Endpoint: `/v5/asset/transfer/query-sub-member-list`
+  - Description: Query the sub UIDs under a main UID. It returns up to 2000 sub accounts, if you need more, please call this [endpoint](https://bybit-exchange.github.io/docs/v5/user/page-subuid).
+
+## User
+
+#### **Get UID Wallet Type**
+  - Endpoint: `/v5/user/get-member-type`
+  - Description: Get available wallet types for the master account or sub account.
+
 ## Spot Leverage Token
 
 #### **Get Leverage Token Info**

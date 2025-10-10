@@ -1,3 +1,9 @@
+### v2025.10.10
+- **Enhancements**
+  - [User] Get UID Wallet Type API
+  - [Asset] Get Coin Info API
+  - [Asset] Get Sub UID API
+
 ### v2025.9.27
 - **Enhancements**
   - [Position] Set Auto Add Margin API

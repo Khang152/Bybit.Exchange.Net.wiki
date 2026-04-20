@@ -1,3 +1,9 @@
+### v2026.20.04
+- **Enhancements**
+  - [Common] Add support for .NET 10
+  - [Common] Add `ResponseDetails` property to `BybitResponse`.
+  - [Common] Update `BybitUtils` to parse non-success HTTP status codes and map them to `RetCode = 999`
+
 ### v2025.10.10
 - **Enhancements**
   - [User] Get UID Wallet Type API

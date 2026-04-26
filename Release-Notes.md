@@ -2,7 +2,7 @@
 - **Enhancements**
   - [Common] Add WebSocket
 
-### v2026.4.20.
+### v2026.4.20
 - **Enhancements**
   - [Common] Add support for .NET 10
   - [Common] Add `ResponseDetails` property to `BybitResponse`.
